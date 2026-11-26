@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: hotstar-container
-        image: puneetdeshiya1/hotstar:v2
+        image: puneetdeshiya1/hotstar:v3
         ports:
         - containerPort: 80
 ---
